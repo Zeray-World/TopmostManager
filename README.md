@@ -52,7 +52,8 @@ the normal Z-order — coverable like everything else.
 
 ### Get the exe
 
-- **Download from [Releases](../../releases)** — grab `置顶窗口管理.exe` and double-click it, or
+- **Download from [Releases](../../releases)** — grab `TopmostManager-v1.0.0.exe`
+  (the compiled 置顶窗口管理.exe) and double-click it, or
 - **Build it yourself** — see [Build from source](#build-from-source) below (uses the compiler
   that ships with Windows; Visual Studio is not needed)
 
@@ -193,8 +194,9 @@ apply to this icon.
 Z 序规则，跟谁被点击、谁刚获得焦点无关。所以聊天悬浮窗、桌面歌词、录屏工具条
 这类置顶窗口，用普通窗口永远盖不住——本工具就是缺的那一个开关。
 
-**使用**：到 [Releases](../../releases) 下载 `置顶窗口管理.exe` 双击即可；
-或双击 `一键编译.bat` 自行编译（用 Windows 自带的 .NET 编译器，无需 Visual Studio）。
+**使用**：到 [Releases](../../releases) 下载 `TopmostManager-v1.0.0.exe`（即编译好的
+置顶窗口管理.exe）双击即可；或双击 `一键编译.bat` 自行编译（用 Windows 自带的
+.NET 编译器，无需 Visual Studio）。
 
 ---
 
