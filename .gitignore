@@ -1,0 +1,6 @@
+# Windows 资源管理器元数据（内含本机路径）
+desktop.ini
+Thumbs.db
+
+# 编译产物 —— 通过 GitHub Releases 发布，不进仓库
+*.exe
