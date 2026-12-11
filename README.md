@@ -59,22 +59,14 @@ the normal Z-order — coverable like everything else.
 
 ### The window
 
-```
-┌──────────┬────────────────────────────────────────────┐
-│ 置顶窗口  │  共 3 个置顶窗口 · 应用 1 · 系统 2           │
-│          │  [搜索框]          [重新扫描] [全部取消置顶] │
-│ ● 全部 3 ├────────────────────────────────────────────┤
-│ ● 应用 1 │  ● 应用 1                                   │
-│ ● 系统 2 │  ┌──────────────────────────────────────┐  │
-│          │  │▎[icon] App name · title   TOPMOST [取消]│ │
-│          │  └──────────────────────────────────────┘  │
-└──────────┴────────────────────────────────────────────┘
-```
+![Main window](截图/主界面.png)
 
 Left rail: category filters (全部 All / 应用 Apps / 系统 System) with live counts.
 Main area: one card per topmost window — color strip (orange = app, purple = system),
-real program icon, friendly name + window title, process name + full path, and a
-`TOPMOST` pill with a cancel button.
+real program icon, friendly name + window title, process name + full exe path, and a
+`TOPMOST` pill with a cancel button. In the screenshot above the only topmost windows
+are system surfaces: the taskbar and an IME status bar, both correctly classified
+as 系统 (System) — which is why the batch button won't touch them.
 
 ### Operations
 
@@ -84,6 +76,11 @@ real program icon, friendly name + window title, process name + full path, and a
 | **全部取消置顶** | Batch-cancels every **app** window in the current filter — system windows are skipped automatically |
 | **重新扫描** | Re-enumerates the current topmost windows |
 | **Search box** | Live filter by title / process name / window class |
+
+Category filters narrow the list instantly — switching to 应用 (Apps) keeps only app
+windows and hides system surfaces entirely:
+
+![Category filter](截图/应用分类.png)
 
 > The UI is in Chinese. Control reference: 全部=All, 应用=Apps, 系统=System,
 > 取消置顶=Cancel topmost, 重新扫描=Rescan, 搜索=Search.
